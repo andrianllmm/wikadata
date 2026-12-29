@@ -1,0 +1,11 @@
+ID,Name,Concepticon_ID,Concepticon_Gloss,Category,Comment
+1_hand,hand,1277,HAND,body parts,
+2_left,left,244,LEFT,directions,
+3_right,right,1019,RIGHT,directions,
+4_legfoot,leg/foot,2098,FOOT OR LEG,body parts,
+5_towalk,to walk,1443,WALK,verbs,
+9_toswim,to swim,1439,SWIM,verbs,
+10_dirty,dirty,1230,DIRTY,adjectives,
+17_liver,liver,1224,LIVER,body parts,
+150_yellow,yellow,1424,YELLOW,colors,
+171_tohide,to hide,2486,HIDE,verbs,intransitive

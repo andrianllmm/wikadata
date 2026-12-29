@@ -1,0 +1,173 @@
+id,iso639_3,glottocode,name,latitude,longitude
+abc,abc,amba1267,Ambala Ayta,14.8156,120.283
+abd,abd,cama1250,Camarines Norte Agta,14.1571,122.835
+abp,abp,aben1249,Abenlen Ayta,15.4131,120.2
+abx,abx,inab1237,Inabaknon,12.4264,124.166
+agk,agk,isar1235,Isarog Agta,13.651,123.332
+agn,agn,agut1237,Agutaynen,10.5328,119.655
+agt,agt,cent2084,Central Cagayan Agta,17.9571,121.857
+agv,agv,remo1247,Hatang Kayi,14.6254,121.453
+agy,agy,sout2905,Southern Alta,15.1841,121.054
+agz,agz,mtir1235,Mt. Iriga Agta,13.4566,123.463
+akl,akl,akla1240,Aklanon,11.55432,122.35413
+alj,alj,alan1249,Alangan,13.0982,121.022
+apf,apf,agta1234,Agta-Pahanan,17.0538,122.2802
+aqn,aqn,nort2875,Northern Alta,15.6913,121.454
+atd,atd,atam1240,Ata Manobo,7.7789,125.499
+atk,atk,atii1237,Ati,11.1539,122.512
+atl,atl,mtir1236,Mt. Iraya Agta,13.4588,123.552
+atm,atm,ataa1240,Ata,9.715,122.9
+atp,atp,pudt1235,Pudtol Atta,18.2112,121.379
+att,att,pamp1244,Pamplona Atta,18.4738,121.3
+atz,atz,arta1239,Arta,16.4185,121.656
+ayt,ayt,bata1297,Bataan Ayta,14.4153,120.49
+azt,azt,fair1238,Faire Atta,17.9808,121.436
+bcl,bcl,cent2087,Coastal-Naga Bikol,13.7574,123.403
+bfx,bfx,bant1293,Bantayanon,11.2144,123.755
+bgi,bgi,gian1241,Giangan,6.99967,125.359
+bgs,bgs,taga1272,Tagabawa,6.9712,125.175
+bhk,bhk,alba1269,Inland-Buhi-Daraga Bikol,13.1989,123.49
+bjx,bjx,bana1288,Banao Itneg,17.5643,121.05
+bkb,bkb,fina1242,Eastern-Southern Bontok,17.0319,121.11
+bkd,bkd,binu1244,Talaandig-Binukid,8.15933,124.892
+bks,bks,masb1237,Masbate Sorsogon,12.8438,124.002
+bku,bku,buhi1245,Buhid,12.6396,121.21
+bln,bln,sout2912,Coastal-Virac Bikol,13.6989,124.29
+blw,blw,bala1310,Balangao,17.0994,121.272
+blx,blx,magi1241,Mag-Indi Ayta,14.9617,120.182
+bnj,bnj,east2482,Eastern Tawbuid,12.8968,121.177
+bno,bno,bant1288,Bantoanon,12.5194,122.034
+bpr,bpr,koro1310,Koronadal Blaan,6.20529,125.007
+bps,bps,sara1326,Sarangani Blaan,6.03691,125.354
+btn,btn,rata1245,Ratagnon,12.2785,121.187
+bto,bto,irig1242,Iriga Bicolano,13.3896,123.331
+btw,btw,butu1244,Butuanon,8.87009,125.418
+bvy,bvy,bayb1234,Baybayanon,10.6956,124.8086
+bya,bya,bata1301,Batak,10.1115,119.025
+cbk,cbk,chav1241,Chavacano,7.435034,122.18849
+cbw,cbw,kina1252,Kinabalian,10.2589,125.2217
+ceb,ceb,cebu1242,Cebuano,8.38799,124.367
+cgc,cgc,kaga1256,Kagayanen,10.4656,119.872
+clu,clu,calu1238,Caluyanun,12.0489,121.384
+cps,cps,capi1239,Capiznon,11.4122,122.954
+cts,cts,nort2883,Northern Catanduanes Bicolano,13.9032,124.27
+cyo,cyo,cuyo1237,Cuyonon,10.3201,119.3
+daw,daw,dava1245,Davawenyo,7.22613,126.458
+dgc,dgc,casi1235,Casiguran-Nagtipunan Agta,16.2176,121.878
+due,due,umir1236,Umiray Dumaget Agta,14.8757,121.508
+dul,dul,alab1246,Alabat Island Agta,14.1217,122.014
+duo,duo,dupa1235,Dupaninan Agta,17.3748,122.188
+duy,duy,dica1235,Dicamay Agta,17.8846,121.606
+esy,esy,eska1234,Eskayan,,
+fil,fil,fili1244,Filipino,12.265,123.464
+gad,gad,gadd1244,Gaddang,16.5468,121.177
+gdg,gdg,gada1258,Ga'dang,17.2238,121.455
+hil,hil,hili1240,Hiligaynon,10.4018,122.974
+hnn,hnn,hanu1241,Hanunoo,12.4159,121.221
+ibg,ibg,iban1267,Ibanag,17.4201,121.891
+ibl,ibl,ibal1244,Ibaloi,16.4263,120.695
+ifa,ifa,amga1235,Amganad Ifugao,16.9016,121.042
+ifb,ifb,bata1298,Batad Ifugao,16.8266,121.23
+ifk,ifk,tuwa1243,Tuwali Ifugao,16.6646,121.113
+ifu,ifu,mayo1262,Mayoyao Ifugao,16.9984,121.29
+ify,ify,kele1259,Keley-i Kallahan,16.7099,121.035
+ilk,ilk,ilon1239,Ilongot,16.3785,121.547
+ill,ill,iran1262,Iranun,4.3362,118.224
+ilo,ilo,ilok1237,Iloko,15.9361,120.993
+inn,inn,isin1239,Isinai,16.3299,121.12
+iry,iry,iray1237,Iraya,13.381,120.65
+isd,isd,isna1241,Isnag,18.2139,121.16
+itb,itb,bino1237,Binongan Itneg,17.5972,120.876
+iti,iti,inla1260,Inlaod Itneg,17.61752,120.65389
+itt,itt,maen1235,Maeng Itneg,17.2453,120.718
+itv,itv,itaw1240,Itawit,17.7329,121.58
+ity,ity,moya1235,Moyadan Itneg,17.4232,120.702
+ivb,ivb,ibat1238,Ibatan,18.9398,121.909
+ivv,ivv,ivat1242,Itbayat,20.77,121.85
+iwk,iwk,iwak1237,I-Wak,16.30448,120.78633
+kak,kak,ahin1234,Ahin-Kayapa Kalanguya,16.321,120.90003
+kkg,kkg,maba1279,Mabaka Valley Kalinga,17.6683,121.073
+klg,klg,taga1268,Tagakaulu Kalagan,6.45338,125.426
+kll,kll,kaga1255,Kagan Kalagan,7.10698,125.61
+kmd,kmd,madu1248,Madukayang Kalinga,17.1794,121.236
+kmk,kmk,limo1248,Limos Kalinga,17.6081,121.381
+kml,kml,lowe1412,Tanudan Kalinga,17.3441,121.311
+knb,knb,lubu1243,Lubuagan Kalinga,17.3879,121.0365
+kne,kne,kank1243,Kankanaey,16.8548,120.689
+kqe,kqe,kala1388,Kalagan,6.8126,125.328
+krj,krj,kina1250,Kinaray-a,10.8131,122.297
+ksc,ksc,sout2908,Bangad,17.2936,121.068
+ksn,ksn,kasi1256,Kasiguranin,16.1881,122.118
+ktq,ktq,kata1268,Katabaga,17.9509,121.544
+kyb,kyb,butb1235,Butbut Kalinga,17.2239,121.091
+kyj,kyj,kara1487,Karao,16.5655,120.956
+kyk,kyk,kama1363,Kamayo,8.10796,126.314
+kyn,kyn,karo1299,Northern Binukidnon,9.992,122.816
+laa,laa,lapu1236,Lapuyan Subanun,7.53449,123.13
+lbk,lbk,cent2292,Central Bontoc,17.08,120.92
+loc,loc,inon1237,Inonhan,12.284,122.03
+mala1534,,mala1534,Malaweg,17.844833,121.391322
+mba,mba,higa1237,Higaonon,8.61202,125.071
+mbb,mbb,west2555,Western Bukidnon Manobo,7.6682,124.825
+mbd,mbd,diba1242,Dibabawon Manobo,7.85664,126.018
+mbi,mbi,ilia1236,Ilianen Manobo,7.34448,124.766
+mbs,mbs,sara1327,Sarangani Manobo,5.84903,125.499
+mbt,mbt,mati1250,Matigsalug Manobo,7.72124,125.16
+mdh,mdh,magu1243,Maguindanao,6.9453,124.509
+mkx,mkx,cina1236,Cinamiguin Manobo,9.1793,124.721
+mmn,mmn,mama1275,Minamanwa,9.44744,125.548
+mqk,mqk,raja1254,Rajah Kabunsuwan Manobo,8.2934,126.266
+mrw,mrw,mara1404,Maranao,7.79414,124.175
+mry,mry,kara1489,Mandaya,7.50481,126.409
+msb,msb,masb1238,Masbatenyo,12.21453,123.63579
+msk,msk,mans1262,Mansaka,6.79221,126.181
+msm,msm,agus1235,Agusan Manobo,8.62731,125.742
+mta,mta,cota1241,Cotabato Manobo,6.39417,124.234
+mtw,mtw,maga1264,Southern Binukidnon,9.49196,122.769
+obo,obo,obom1235,Obo Manobo,7.29141,125.09
+pag,pag,pang1290,Pangasinan,15.9377,120.365
+pam,pam,pamp1243,Pampanga,14.9603,120.502
+plc,plc,cent2091,Central Palawano,8.77013,117.838
+plv,plv,sout2916,Southwest Palawano,8.67624,117.36
+plw,plw,broo1239,Brooke's Point Palawano,8.83891,117.871
+prf,prf,para1306,Paranan,17.0,122.372
+prh,prh,poro1253,Porohanon,10.6726,124.454
+psp,psp,phil1239,Philippine Sign Language,16.916,121.512
+pwm,pwm,molb1237,Molbog,7.956663,117.030502
+rol,rol,romb1245,Romblomanon,12.4047,122.56
+sbl,sbl,boto1242,Botolan Sambal,15.2315,120.164
+sfe,sfe,east2694,Eastern Subanen,8.2475,123.5234
+sgb,sgb,maga1263,Mag-Anchi Ayta,15.1954,120.459
+sgd,sgd,suri1273,Surigaonon,9.0,126.0
+sjm,sjm,mapu1244,Mapun,6.09061,118.75
+skn,skn,koli1253,Kolibugan Subanon,7.77212,122.567
+slm,slm,pang1291,Pangutaran Sama,6.27167,120.536
+smk,smk,boli1256,Bolinao,16.3071,119.853
+sml,sml,cent2092,Central Sama,7.004574,118.455978
+snl,snl,sang1337,Sangil,5.40229,125.378
+srg,srg,sulo1237,Sulod,11.2473,122.551
+srv,srv,wara1299,Waray Sorsogon,12.6795,124.015
+ssb,ssb,sout2918,Southern Sama,4.755836,119.483887
+sse,sse,bala1311,Balangingi,6.011614,121.686646
+stb,stb,nort2885,Northern Subanen,8.5232,123.588
+suc,suc,west2557,Western Subanon,7.79964,122.341
+sxn,sxn,sang1336,Sangir,3.50554,125.56523
+syb,syb,cent2089,Central Subanen,8.12701,123.018
+taut1234,,taut1234,Taut Batu,8.88129,117.673091
+tbk,tbk,cala1258,Calamian Tagbanwa,12.0716,120.094
+tbl,tbl,tbol1240,Tboli,6.20377,124.538
+tbw,tbw,tagb1258,Tagbanwa,9.54263,118.497
+tdy,tdy,tady1237,Tadyawan,13.0211,121.305
+tgl,tgl,taga1270,Tagalog,14.06,121.747
+tgn,tgn,tand1258,Tandaganon,8.9815,126.186
+tgt,tgt,cent2090,Central Tagbanwa,10.6519,119.338
+tis,tis,masa1307,Masadiit Itneg,17.4501,120.829
+tiu,tiu,adas1235,Adasen,17.8187,120.905
+tiy,tiy,tiru1241,Tiruray,6.77321,124.127
+tsg,tsg,taus1251,Tausug,5.12236,118.88
+twb,twb,west2559,Western Tawbuid,12.8227,121.026
+war,war,wara1300,Waray (Philippines),11.4911,125.012
+xnn,xnn,nort2877,Northern Kankanay,17.1057,120.786
+xsb,xsb,tina1248,Tinà Sambal,15.5797,120.095
+yka,yka,yaka1277,Yakan,6.531023,122.021729
+yog,yog,yoga1237,Yogad,16.7015,121.718

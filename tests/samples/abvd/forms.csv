@@ -1,0 +1,29 @@
+ID,Local_ID,Language_ID,Parameter_ID,Value,Form,Segments,Comment,Source,Cognacy,Loan,Graphemes,Profile,Cognacy_Comment,Contribution_ID,Loan_Raw
+1-1_hand-1,71401,1,1_hand,lima,lima,,,,"1,64",false,,,,1,
+1-1_hand-2,71402,1,1_hand,limə,limə,,,,"1,64",false,,,,1,
+1-2_left-1,358,1,2_left,kebot,kebot,,,,,false,,,,1,
+1-3_right-1,71468,1,3_right,tengawan,tengawan,,,,"1,83",false,,,,1,
+1-3_right-2,71469,1,3_right,təŋawan,təŋawan,,,,"1,83",false,,,,1,
+36-1_hand-1,36,36,1_hand,líma,líma,,and arm,288,"1,64",false,,,,36,
+36-2_left-1,393,36,2_left,ʔigíd,ʔigíd,,,288,36,false,,,,36,
+36-3_right-1,750,36,3_right,ʔawán,ʔawán,,,288,"1,62",false,,,,36,
+36-4_legfoot-1,1107,36,4_legfoot,sikí,sikí,,,288,24,false,,,,36,
+36-5_towalk-1,1464,36,5_towalk,manálan,manálan,,,288,21,false,,,,36,
+277-1_hand-1,277,277,1_hand,kamáy,kamáy,,,,13,false,,,,277,
+277-2_left-1,634,277,2_left,kaliwáq,kaliwáq,,,,67,false,,,,277,
+277-3_right-1,991,277,3_right,kánan,kánan,,,,"1,73",false,,,,277,
+277-4_legfoot-1,1348,277,4_legfoot,paqá,paqá,,,,20,false,,,,277,
+277-5_towalk-1,1705,277,5_towalk,lumákad,lumákad,,,,40,false,,,,277,
+289-1_hand-1,289,289,1_hand,panorowan,panorowan,,,358,22,false,,,,289,
+289-2_left-1,83928,289,2_left,holi,holi,,left,358,26,false,,,,289,
+289-2_left-2,83929,289,2_left,kaholi,kaholi,,left (affixed),358,26,false,,,,289,
+289-3_right-1,83936,289,3_right,wanan,wanan,,right,358,1,false,,,,289,
+289-3_right-2,83937,289,3_right,kawanan,kawanan,,right (affixed),358,"1,62",false,,,,289,
+1263-1_hand-1,299940,1263,1_hand,gamɨt,gamɨt,,,334,21,false,,,,1263,
+1263-2_left-1,299941,1263,2_left,kaliwaʔ,kaliwaʔ,,,334,67,true,,,,1263,L
+1263-5_towalk-1,299942,1263,5_towalk,alyakoʔ,alyakoʔ,,,334,1,false,,,,1263,
+1263-9_toswim-1,299943,1263,9_toswim,laŋɨy,laŋɨy,,,334,1,false,,,,1263,
+1263-10_dirty-1,299944,1263,10_dirty,yaŋat,yaŋat,,,334,115,false,,,,1263,
+1263-17_liver-1,299950,1263,17_liver,agtay,agtay,,,334,"1,51",true,,,,1263,L
+1263-150_yellow-1,300035,1263,150_yellow,dilaw,dilaw,,from Tagalog,334,27,true,,,,1263,L
+1263-171_tohide-1,300049,1263,171_tohide,tagoʔ,tagoʔ,,,334,13,true,,,,1263,L

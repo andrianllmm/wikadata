@@ -1,0 +1,29 @@
+ID,Name,Macroarea,Latitude,Longitude,Glottocode,ISO639P3code,Level,Countries,Family_ID,Language_ID,Closest_ISO369P3code,First_Year_Of_Documentation,Last_Year_Of_Documentation,Is_Isolate
+aust1307,Austronesian,Africa;Eurasia;Papunesia;South America,18.021904113884965,122.05700483729152,aust1307,,family,,,,,,,
+uppe1424,Upper Tanudan Kalinga,Papunesia,17.2143,121.202,uppe1424,kgh,language,PH,book1242,,kgh,,,false
+sors1239,Sorsogon Ayta,Papunesia,13.0426,124.165,sors1239,ays,language,PH,unat1236,,ays,,,false
+ilok1237,Iloko,Papunesia,15.9361,120.993,ilok1237,ilo,language,PH,aust1307,,ilo,,,false
+bali1278,Balinese,Papunesia,-8.35714,115.075,bali1278,ban,language,ID,aust1307,,ban,,,false
+ibat1238,Ibatan,Papunesia,18.9398,121.909,ibat1238,ivb,language,PH,aust1307,,ivb,,,false
+babu1242,Babuyan,Papunesia,19.48,121.96,babu1242,,dialect,PH,aust1307,ibat1238,ivb,,,
+ivat1242,Itbayat,Papunesia,20.77,121.85,ivat1242,ivv,language,PH,aust1307,,ivv,,,false
+iran1262,Iranun,Papunesia,4.3362,118.224,iran1262,ill,language,MY,aust1307,,ill,,,false
+amer1248,American Sign Language,Africa;North America,33.8117,-81.6121,amer1248,ase,language,BB;BF;BJ;BO;CA;CD;CF;CI;CN;GA;GH;JM;KE;MG;MR;NG;PH;SG;TD;TG;US;ZW,sign1238,,ase,,,false
+mala1534,Malaweg,Papunesia,17.844833,121.391322,mala1534,,language,PH,aust1307,,,,,false
+yaka1277,Yakan,Papunesia,6.531023,122.021729,yaka1277,yka,language,PH,aust1307,,yka,,,false
+phil1247,Philippines Iranun,Papunesia,4.3362,118.224,phil1247,ilp,dialect,PH,aust1307,iran1262,ilp,,,
+indo1316,Standard Indonesian,Papunesia,-7.33458,109.716,indo1316,ind,language,ID;NL;PH;SA;SG;US,aust1307,,ind,,,false
+taut1234,Taut Batu,Papunesia,8.88129,117.673091,taut1234,,language,PH,aust1307,,,,,false
+fili1244,Filipino,Papunesia,12.265,123.464,fili1244,fil,language,PH,aust1307,,fil,,,false
+taga1270,Tagalog,Papunesia,14.06,121.747,taga1270,tgl,language,PH,aust1307,,tgl,,,false
+alba1269,Inland-Buhi-Daraga Bikol,Papunesia,13.1989,123.49,alba1269,bhk,language,PH,aust1307,,bhk,,,false
+pang1290,Pangasinan,Papunesia,15.9377,120.365,pang1290,pag,language,PH,aust1307,,pag,,,false
+buhi1243,Buhi,Papunesia,13.17,123.5,buhi1243,ubl,dialect,PH,aust1307,alba1269,ubl,,,
+cent2292,Central Bontoc,Papunesia,17.08,120.92,cent2292,lbk,language,PH,aust1307,,lbk,,,false
+fina1242,Eastern-Southern Bontok,Papunesia,17.0319,121.11,fina1242,bkb,language,PH,aust1307,,bkb,,,false
+east2881,Eastern Bontok,Papunesia,17.08,121.17,east2881,ebk,dialect,PH,aust1307,fina1242,ebk,,,
+amba1267,Ambala Ayta,Papunesia,14.8156,120.283,amba1267,abc,language,PH,aust1307,,abc,,,false
+cebu1242,Cebuano,Papunesia,8.38799,124.367,cebu1242,ceb,language,PH,aust1307,,ceb,,,false
+mans1262,Mansaka,Papunesia,6.79221,126.181,mans1262,msk,language,PH,aust1307,,msk,,,false
+kank1243,Kankanaey,Papunesia,16.8548,120.689,kank1243,kne,language,PH,aust1307,,kne,,,false
+chav1241,Chavacano,Papunesia,7.435034,122.18849,chav1241,cbk,language,PH,indo1319,,cbk,,,false

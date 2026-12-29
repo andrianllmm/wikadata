@@ -1,0 +1,43 @@
+name: Release
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Version tag, such as v1.0.0
+        required: true
+      draft:
+        description: Create a draft to review before publishing
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    env:
+      GH_TOKEN: ${{ github.token }}
+      VERSION: ${{ inputs.version }}
+      DRAFT: ${{ inputs.draft }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10.4.2
+      - name: Check the version
+        run: '[[ "$VERSION" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]'
+      - run: uv sync --locked
+      - run: uv run pytest
+      - run: uv run wikadata release
+      - name: Create the release
+        run: |
+          cat > notes.md <<'EOF'
+          - `wikadata-cc-by.tar.gz`: ABVD words (CC BY 4.0) and Tatoeba sentences (CC BY 2.0 FR)
+          - `wikadata-wiktionary-cc-by-sa.tar.gz`: Wiktionary words (CC BY-SA 4.0)
+          - `wikadata-inputs-*.tar.gz`: filtered inputs, to rebuild this release
+
+          Each archive has an `ATTRIBUTION.md`. Source versions and checksums are in `manifest.json`.
+          EOF
+          gh release create "$VERSION" release/* --target "$GITHUB_SHA" --title "$VERSION" \
+            --notes-file notes.md --draft="$DRAFT"
